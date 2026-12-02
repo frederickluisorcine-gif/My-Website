@@ -1,4 +1,4 @@
-# Frederick Orcine — Video Editor & Graphic Designer Portfolio
+# Frederick Orcine — Video Editor Portfolio
 
 Static site. No build step, no framework — just `index.html`, `css/`, `js/`, `assets/`.
 
